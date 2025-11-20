@@ -145,6 +145,9 @@ It's free & open-source. Enjoy! 🚀
 | 🌟 | [FullStro](http://fullstro.com/black-friday-deals/) | FullStro is an all-in-one multi-channel business automation platform that helps e-commerce businesses manage inventory, orders, and websites effortlessly. No code needed, fully integrated, and synchronized across sales, payments, and delivery systems. | **70% OFF** Coupon code Auto-Applied 2025-12-06 |
 | ✉️ | [Tigrmail](https://tigrmail.com/?utm_source=rare-big-deal) | A developer-friendly temporary email API for testing signups, email confirmations, OTP codes, and full email workflows. | **50% OFF first month** with code **BLACKTIGR50** | 2025-12-01 |
 | 🚀 | [Unicorn Platform](https://unicornplatform.com/) | AI website builder to quickly create websites without design or dev skills for SaaS, Apps, Directories, Blogs, Personal pages | **20% OFF** first payment, code **JOHNRUSH** | 2025-12-07 |
+| 🚀 | [Meku](https://meku.dev/pricing) | Meku.dev helps developers build AI-powered websites and tools faster, designed for modern, scalable UI generation. | **30% Flat Discount** on All Yearly Plans with code **BLFCM2025** | 2025-12-02 |
+| ⚡ | [Static.run](https://static.run/pricing) | Blazing-fast static site hosting platform optimized for modern web projects with analytics and one-click deployment. | **30% Flat Discount** on All Yearly Plans with code **BLFCM2025** | 2025-12-02 |
+| 📝 | [FormBold](https://formbold.com/pricing) | Powerful form backend to receive submissions via Email, Slack, Notion, and more, no coding required. Simplify form handling with an API-powered backend. | **40% Flat Discount** on All Yearly Plans with code **BLFCM2025** | 2025-12-02 |
 
 
 ### Browser Extensions
@@ -219,6 +222,7 @@ It's free & open-source. Enjoy! 🚀
 | 🚀 | [Side Space](https://www.sidespace.app) | The World‘s First AI Assistant for your Tabs | **40% OFF** with discount code **BF40** | 2025-12-01 |
 | ⚡️ | [ClipboardAI](https://www.clipboard-ai.com) | Instantly run AI prompts with shortcuts, anywhere — translate, fix grammar, improve text, and more. | **$20 OFF** (launch offer) | 2025-12-31 |
 | 🏗️ | [Anything](https://createanything.com) | Anything is a Vibe Coding platform that lets you build Anything you can imagine. No Coding Needed. | **50% OFF** with discount code **RBD2K25** (available on all plans, monthly, yearly, or credits) | 2025-12-01 |
+| 🤖 | [Aymo AI](https://aymo.ai/pricing) | All-in-one multi-AI chat platform designed for developers and teams to collaborate, create, and connect faster. | **20% Flat Discount** on Premium Yearly Plan with code **BLFCM2025** | 2025-12-02 |
 
 
 
@@ -432,6 +436,8 @@ It's free & open-source. Enjoy! 🚀
 | | Name | Description | Deal | Expires on date |
 | - | - | - | - | - |
 | 🖼️ | [Background Remover](https://www.backgroundremover.com/) | Backgrounds gone in one click. No Photoshop required. Studio-quality precision with lightning-fast processing. Supports JPG, PNG, WEBP. | 40% OFF with code **BLACKFRIDAY2025** | 2025-12-01 |
+| 🎨 | [Lineicons](https://lineicons.com/pricing) | Get access to 30,000+ premium vector icons across 60+ categories and 10 unique styles, perfect for developers and designers. Available in SVG, JSX, TSX, PNG, and more formats. | **40% Flat Discount** on Business Plans with code **BLFCM2025** | 2025-12-02 |
+| 🎨 | [UIdeck](https://uideck.com/all-access) | Access 100+ high-quality HTML, React, Tailwind CSS, and Bootstrap templates handcrafted for startups, SaaS, and business landing pages. Build stunning sites effortlessly. | **60% Flat Discount** on All Plans with code **BLFCM2025** | 2025-12-02 |
 
 
 ### AI Design Tools
@@ -680,6 +686,15 @@ It's free & open-source. Enjoy! 🚀
 | 📁 | [Dirstarter](https://dirstarter.com?discountCode=BF2025) | Launch Your Directory Website and Start Making Money Today | **40% OFF** on all tiers with code **BF2025** | 2025-12-01 |
 | 🔥 | [Nextless.js React SaaS Boilerplate](https://nextlessjs.com) | Full-stack Next.js + Serverless SaaS boilerplate with Auth, Payments, Teams, Dashboards - TypeScript & Tailwind on AWS. | **66% OFF** on Single license - includes 3 databases instead of 1 (PostgreSQL, MySQL, MongoDB) | 2025-12-03 |
 | 🚀 | [LaunchFast](https://www.launchfa.st/) | Save hours with complete SaaS starter kits for Next.js, SvelteKit, and Astro — including SEO, auth, payments, docs, analytics, and more. | **$50 OFF** using `BLACKFRIDAY` | 2025-12-01 |
+| 🎨 | [TailGrids](https://tailgrids.com/pricing) | Discover 600+ Tailwind CSS UI components, blocks, and templates for HTML, React, Vue, and Figma. Build stunning interfaces faster with ready-to-use elements. | **30% Flat Discount** on All Access Plans with code **BLFCM2025** | 2025-12-02 |
+| 📊 | [TailAdmin](https://tailadmin.com/pricing) | Tailwind CSS Dashboard Template featuring 500+ ready-to-use UI components for HTML, React, Next.js, and Vue. Build modern dashboards easily. | **30% Flat Discount** on Business Plans with code **BLFCM2025** | 2025-12-02 |
+| 🚀 | [SaaSBold](https://saasbold.com/pricing) | Full-stack Next.js SaaS boilerplate with authentication, billing, and dashboard components, ready for production. Ideal for SaaS and startup projects. | **40% Flat Discount** on All Plans with code **BLFCM2025** | 2025-12-02 |
+| ⚡ | [NextjsTemplates](https://nextjstemplates.com/all-access) | 20+ high-quality Next.js templates and starter kits for landing pages, SaaS apps, and portfolios. Launch web projects faster than ever. | **40% Flat Discount** on Business Plans with code **BLFCM2025** | 2025-12-02 |
+| 🎨 | [TailTemplates](https://tailtemplates.com/all-access) | Premium Tailwind CSS templates crafted for startups, apps, and SaaS websites. Fast, responsive, and easy to customize. | **80% Flat Discount** on All Yearly Plans with code **BLFCM2025** | 2025-12-02 |
+| 📊 | [NextAdmin](https://nextadmin.co/pricing) | Next.js-based Admin Dashboard Template featuring 200+ components and ready pages. Perfect for building modern web dashboards. | **30% Flat Discount** on Business Plans with code **BLFCM2025** | 2025-12-02 |
+| 🛒 | [NextMerce](https://nextmerce.com/pricing) | Complete Next.js eCommerce boilerplate with modern design and high performance. Perfect for startups and online stores. | **30% Flat Discount** on All Plans with code **BLFCM2025** | 2025-12-02 |
+| 🤖 | [AI Starter Kit](https://aistarterkit.dev/pricing) | Build AI-powered applications using the Next.js-based AI Starter Kit. Integrated with OpenAI API and Vercel for production-ready apps. | **30% Flat Discount** on All Plans with code **BLFCM2025** | 2025-12-02 |
+| 🛍️ | [CozyCommerce](https://cozycommerce.dev/pricing) | Create an eCommerce store with 100+ UI components and 20+ pre-built pages built using Next.js and Tailwind CSS. Fully customizable and developer-friendly. | **30% Flat Discount** on All Plans with code **BLFCM2025** | 2025-12-02 |
 
 ### Astro
 | | Name | Description | Deal | Expires on date |
